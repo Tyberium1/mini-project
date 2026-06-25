@@ -1,0 +1,16 @@
+{
+  "posts": [
+    {
+      "title": "11",
+      "content": "121",
+      "id": "twM16gCwm8g"
+    },
+    {
+      "title": "211212",
+      "content": "121212",
+      "id": "rgqnXvMOnxs"
+    }
+  ],
+  "comments": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

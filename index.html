@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<h1>Блог</h1>
+
+<form id="createPostForm">
+    <input
+        type="text"
+        id="titleInput"
+        placeholder="Заголовок поста"
+        required
+    >
+
+    <textarea
+        id="contentInput"
+        placeholder="Текст поста"
+        required
+    ></textarea>
+
+    <button type="submit">
+        Створити пост
+    </button>
+</form>
+
+<input
+    type="text"
+    id="searchInput"
+    placeholder="Пошук постів..."
+>
+
+<div id="postsContainer"></div>
+
+<script type="module" src="./script.js"></script>
+
+</body>
+</html>
